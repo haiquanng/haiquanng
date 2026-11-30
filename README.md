@@ -3,7 +3,7 @@
 - Ho Chi Minh City.
 - My major is <b>Software Engineer</b>.
 - Open to collaborating on exciting <b>projects</b> related to software development, AI, and machine learning.
- <!-- - Currently pursuing research in <b>Computer Vision</b> and <b>Deep Learning</b>.-->
+- Currently pursuing research in <b>Computer Vision</b> and <b>Deep Learning</b>.
 
 
  <!-- > **Research Interests**
