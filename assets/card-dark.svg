@@ -4116,14 +4116,14 @@
 <text x="530" y="66" fill="#3fb950" font-weight="700">quan@haiquanng</text>
 <path d="M670 61H960" stroke="#484f58"/>
 <text x="530" y="88" fill="#ffa657">Name:</text>
-<text x="960" y="88" fill="#79c0ff" text-anchor="end">Nguyễn Văn Hải Quân</text>
-<path d="M585 85H779" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="960" y="88" fill="#79c0ff" text-anchor="end">Hai Quan Nguyen</text>
+<path d="M585 85H815" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="108" fill="#ffa657">Location:</text>
 <text x="960" y="108" fill="#79c0ff" text-anchor="end">Ho Chi Minh City, Vietnam</text>
 <path d="M621 105H725" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="128" fill="#ffa657">Role:</text>
-<text x="960" y="128" fill="#79c0ff" text-anchor="end">Software Engineer</text>
-<path d="M585 125H797" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="960" y="128" fill="#79c0ff" text-anchor="end">Software Engineer | Applied AI Engineer</text>
+<path d="M585 125H599" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="148" fill="#ffa657">Uptime.GitHub:</text>
 <text x="960" y="148" fill="#79c0ff" text-anchor="end">3 years, 6 months, 9 days</text>
 <path d="M666 145H725" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
@@ -4137,8 +4137,8 @@
 <text x="960" y="222" fill="#79c0ff" text-anchor="end">ASP.NET Core, FastAPI</text>
 <path d="M612 219H761" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="242" fill="#ffa657">AI:</text>
-<text x="960" y="242" fill="#79c0ff" text-anchor="end">RAG, Gemini API</text>
-<path d="M567 239H815" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="960" y="242" fill="#79c0ff" text-anchor="end">RAG, Voice Agent, Claude Code, Codex</text>
+<path d="M567 239H626" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="262" fill="#ffa657">Languages.Real:</text>
 <text x="960" y="262" fill="#79c0ff" text-anchor="end">Vietnamese, English</text>
 <path d="M675 259H779" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
@@ -4148,11 +4148,11 @@
 <text x="960" y="318" fill="#79c0ff" text-anchor="end">nguyenhaiquan.data@gmail.com</text>
 <path d="M594 315H698" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="338" fill="#ffa657">Website:</text>
-<text x="960" y="338" fill="#79c0ff" text-anchor="end">linkedin.com/in/nguyenhaiquan</text>
-<path d="M612 335H689" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="960" y="338" fill="#79c0ff" text-anchor="end">Coming soon</text>
+<path d="M612 335H851" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="358" fill="#ffa657">LinkedIn:</text>
-<text x="960" y="358" fill="#79c0ff" text-anchor="end">Coming soon</text>
-<path d="M621 355H851" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
+<text x="960" y="358" fill="#79c0ff" text-anchor="end">in/nguyenhaiquan</text>
+<path d="M621 355H806" stroke="#484f58" stroke-width="2" stroke-dasharray="2 7"/>
 <text x="530" y="392" fill="#3fb950" font-weight="700">GitHub Stats</text>
 <path d="M652 387H960" stroke="#484f58"/>
 <text x="530" y="414" fill="#ffa657">Repos.Own:</text>

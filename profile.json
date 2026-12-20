@@ -4,9 +4,9 @@
   "sections": [
     {
       "fields": [
-        {"key": "Name", "value": "Nguyễn Văn Hải Quân"},
+        {"key": "Name", "value": "Hai Quan Nguyen"},
         {"key": "Location", "value": "Ho Chi Minh City, Vietnam"},
-        {"key": "Role", "value": "Software Engineer"},
+        {"key": "Role", "value": "Software Engineer | Applied AI Engineer"},
         {"key": "Uptime.GitHub", "value": "{{uptime}}"}
       ]
     },
@@ -15,7 +15,7 @@
         {"key": "Frontend", "value": "React, Next.js, Vue.js"},
         {"key": "Mobile", "value": "Flutter"},
         {"key": "Backend", "value": "ASP.NET Core, FastAPI"},
-        {"key": "AI", "value": "RAG, Gemini API"},
+        {"key": "AI", "value": "RAG, Voice Agent, Claude Code, Codex"},
         {"key": "Languages.Real", "value": "Vietnamese, English"}
       ]
     },
@@ -23,8 +23,8 @@
       "title": "Contact",
       "fields": [
         {"key": "Email", "value": "nguyenhaiquan.data@gmail.com"},
-        {"key": "Website", "value": "linkedin.com/in/nguyenhaiquan"},
-        {"key": "LinkedIn", "value": "Coming soon"}
+        {"key": "Website", "value": "Coming soon"},
+        {"key": "LinkedIn", "value": "in/nguyenhaiquan"}
       ]
     }
   ]
