@@ -1,0 +1,31 @@
+{
+  "username": "haiquanng",
+  "handle": "quan@haiquanng",
+  "sections": [
+    {
+      "fields": [
+        {"key": "Name", "value": "Nguyễn Văn Hải Quân"},
+        {"key": "Location", "value": "Ho Chi Minh City, Vietnam"},
+        {"key": "Role", "value": "Software Engineer"},
+        {"key": "Uptime.GitHub", "value": "{{uptime}}"}
+      ]
+    },
+    {
+      "fields": [
+        {"key": "Frontend", "value": "React, Next.js, Vue.js"},
+        {"key": "Mobile", "value": "Flutter"},
+        {"key": "Backend", "value": "ASP.NET Core, FastAPI"},
+        {"key": "AI", "value": "RAG, Gemini API"},
+        {"key": "Languages.Real", "value": "Vietnamese, English"}
+      ]
+    },
+    {
+      "title": "Contact",
+      "fields": [
+        {"key": "Email", "value": "nguyenhaiquan.data@gmail.com"},
+        {"key": "Website", "value": "Coming soon"},
+        {"key": "LinkedIn", "value": "Coming soon"}
+      ]
+    }
+  ]
+}
