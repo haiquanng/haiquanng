@@ -4165,17 +4165,17 @@
 <text x="730" y="434" fill="#0550ae" text-anchor="end">7</text>
 <path d="M630 431H711" stroke="#afb8c1" stroke-width="2" stroke-dasharray="2 7"/>
 <clipPath id="bar-light"><rect x="530" y="450" width="430" height="10" rx="5"/></clipPath><g clip-path="url(#bar-light)">
-<rect x="530.00" y="450" width="189.20" height="10" fill="#3178c6"/>
-<rect x="719.20" y="450" width="86.00" height="10" fill="#f1e05a"/>
-<rect x="805.20" y="450" width="51.60" height="10" fill="#a371f7"/>
-<rect x="856.80" y="450" width="103.20" height="10" fill="#afb8c1"/>
+<rect x="530.00" y="450" width="180.60" height="10" fill="#3178c6"/>
+<rect x="710.60" y="450" width="98.90" height="10" fill="#f1e05a"/>
+<rect x="809.50" y="450" width="51.60" height="10" fill="#a371f7"/>
+<rect x="861.10" y="450" width="98.90" height="10" fill="#afb8c1"/>
 </g>
 <rect x="530" y="471" width="9" height="9" rx="2" fill="#3178c6"/>
-<text x="545" y="480" fill="#1f2328" font-size="12.5">TypeScript 44%</text>
+<text x="545" y="480" fill="#1f2328" font-size="12.5">TypeScript 42%</text>
 <rect x="745" y="471" width="9" height="9" rx="2" fill="#f1e05a"/>
-<text x="760" y="480" fill="#1f2328" font-size="12.5">JavaScript 20%</text>
+<text x="760" y="480" fill="#1f2328" font-size="12.5">JavaScript 23%</text>
 <rect x="530" y="491" width="9" height="9" rx="2" fill="#a371f7"/>
 <text x="545" y="500" fill="#1f2328" font-size="12.5">Python 12%</text>
 <rect x="745" y="491" width="9" height="9" rx="2" fill="#afb8c1"/>
-<text x="760" y="500" fill="#1f2328" font-size="12.5">Other 24%</text>
+<text x="760" y="500" fill="#1f2328" font-size="12.5">Other 23%</text>
 </svg>
