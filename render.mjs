@@ -2,6 +2,7 @@
 //   node render.mjs            fetch live stats from GitHub, write assets/card-dark.svg and assets/card-light.svg
 //   node render.mjs raw.json   offline: raw.json = {"user": {...}, "repos": [...]} in GitHub API shape
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs'
+import {createHash} from 'node:crypto'
 import {fetchStats, summarize} from './stats.mjs'
 
 const cfg = JSON.parse(readFileSync('profile.json', 'utf8'))
@@ -123,5 +124,13 @@ function build(name, t) {
 }
 
 mkdirSync('assets', {recursive: true})
-for (const [name, t] of Object.entries(themes)) writeFileSync(`assets/card-${name}.svg`, build(name, t))
+let readme = readFileSync('README.md', 'utf8')
+for (const [name, t] of Object.entries(themes)) {
+  const svg = build(name, t)
+  writeFileSync(`assets/card-${name}.svg`, svg)
+  // cache-bust: browsers keep the old image otherwise, so the README links each card with a hash of its content
+  const v = createHash('sha1').update(svg).digest('hex').slice(0, 8)
+  readme = readme.replaceAll(new RegExp(`assets/card-${name}\\.svg(\\?v=[0-9a-f]+)?`, 'g'), `assets/card-${name}.svg?v=${v}`)
+}
+writeFileSync('README.md', readme)
 console.log('Wrote assets/card-dark.svg and assets/card-light.svg', JSON.stringify(data))
