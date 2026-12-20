@@ -1,0 +1,42 @@
+# Re-renders the profile card once a day so Uptime, repos, stars, followers
+# and languages stay current. Commits only when the card actually changed.
+name: Render profile card
+
+on:
+  schedule:
+    - cron: '5 17 * * *' # 17:05 UTC = 00:05 in Vietnam
+  workflow_dispatch: # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-card
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Render card
+        run: node render.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        run: |
+          git add assets/card-dark.svg assets/card-light.svg README.md
+          if git diff --cached --quiet; then
+            echo "Card unchanged"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile card'
+          git push
