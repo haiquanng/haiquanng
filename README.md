@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://github.com/haiquanng">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg?v=e3797dea">
-      <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg?v=05ac11b1">
-      <img width="100%" alt="Terminal-style profile card for Nguyen Van Hai Quan: software engineer in Ho Chi Minh City, with ASCII art of a sitting otter." src="assets/card-light.svg?v=05ac11b1">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg?v=a746b06d">
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-light.svg?v=1867fead">
+      <img width="100%" alt="Terminal-style profile card for Nguyen Van Hai Quan: software engineer in Ho Chi Minh City, with ASCII art of a sitting otter." src="assets/card-light.svg?v=1867fead">
     </picture>
   </a>
 </div>
